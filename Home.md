@@ -14,7 +14,7 @@ To start the installation, open a terminal and enter:
 sudo brgvos-installer
 ```
 
-Installation can also be performed from the `tty` console, where the installation details can be viewed in `tty8`. However, it is necessary to stop the `Gnome` graphical interface first, because `gdm` runs on `tty7` while `tty8` also runs `Gnome`. This means we won’t be able to see the details within the `Gnome` graphical environment. To stop `Gnome` is necessary to stop `gdm`, run:
+Installation can also be performed from the `tty` console, where the installation details can be viewed in `tty8`. However, it is necessary to stop the `Gnome` graphical interface first, because `gdm` runs on `tty7` while `tty8` runs `Gnome`. This means we won’t be able to see the details within the `Gnome` graphical environment. To stop `Gnome` is necessary to stop `gdm`, run:
 
 ```bash
 sudo vsv stop gdm
