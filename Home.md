@@ -2,25 +2,30 @@
 
 BRGV-OS is based on Void Linux, is a custom Void Linux based distribution.
 
-## Install BRGV-OS using btrfs file system.
+[Install BRGV-OS using btrfs file system.](https://github.com/florintanasa/brgvos-void/wiki/Install-BRGV%E2%80%90OS-using-btrfs-file-system)
 
-The installation process is described for a virtual machine that does not contain another operating system, similar to a real machine. If the machine does contain another operating system, special care must be taken not to delete the `EFI` partition formatted as `VFAT`, or other partitions formatted as `NTFS`. Additionally, if the computer has a `Linux` system, extra caution is required to avoid reformatting the `SWAP` partition, as it would be assigned a new `UUID`, causing boot issues on certain `Linux` distributions that rely on the `SWAP` partition for hibernation recovery. Obviously, we must avoid damaging any partition that we do not intend to use for `BRGV-OS`.
+## In BRGV-OS exist 10 themes 
 
-After booting the `BRGV-OS` live ISO image, the installation process on the hard disk can begin. Upon startup, the user **brgvos** is logged in automatically. The live image includes two users: **root** and **brgvos**, both with the login password **voidlinux**.
+### Two for user likes classical style 
 
-To start the installation, open a terminal and enter:
+|           BRGV-OS with theme Fluent dark                           |             BRGV-OS with theme Fluent light                        |
+|:------------------------------------------------------------------:|:------------------------------------------------------------------:|
+|![Fluent dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Fluent_dark_1.png)|![Fluent light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Fluent_light_1.png)|
 
-```bash
-sudo brgvos-installer
-```
+### Two for user likes Unix style 
+  
+|          BRGV-OS with theme MacTahoe dark                           |            BRGV-OS with theme MacTahoe light                        |
+|:-------------------------------------------------------------------:|:-------------------------------------------------------------------:|
+|![MacTahoe dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/MacTahoe_dark.png)|![MacTahoe light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/MacTahoe_light.png)|
 
-Installation can also be performed from the `tty` console, where the installation details can be viewed in `tty8`. However, it is necessary to stop the `Gnome` graphical interface first, because `gdm` runs on `tty7` while `tty8` runs `Gnome`. This means we won’t be able to see the details within the `Gnome` graphical environment. To stop `Gnome` is necessary to stop `gdm`, run:
+|          BRGV-OS with theme MacTahoe solid dark                     |            BRGV-OS with theme MacTahoe solid light                  |
+|:-------------------------------------------------------------------:|:-------------------------------------------------------------------:|
+|![MacTahoe solid dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/MacTahoe_solid_dark.png)|![MacTahoe solid light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/MacTahoe_solid_light.png)|
 
-```bash
-sudo vsv stop gdm
-```
+|          BRGV-OS with theme WhiteSur dark                           |            BRGV-OS with theme WhiteSur light                        |
+|:-------------------------------------------------------------------:|:-------------------------------------------------------------------:|
+|![WhiteSur dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/WhiteSur_dark.png)|![WhiteSur light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/WhiteSur_light.png)|
 
-Then switch to `tty1` with `ALT+F1`, where you will automatically enter the console, and start the installation process from there.
-The installation process is the same whether started from `Gnome` or the `tty` console.
-The following screenshots of the installation process will be taken from the console.
-
+|          BRGV-OS with theme WhiteSur solid dark                     |            BRGV-OS with theme WhiteSur solid light                  |
+|:-------------------------------------------------------------------:|:-------------------------------------------------------------------:|
+|![WhiteSur solid dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/WhiteSur_solid_dark.png)|![WhiteSur solid light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/WhiteSur_solid_light.png)|
