@@ -12,7 +12,7 @@ BRGV-OS is based on Void Linux, is a custom Void Linux based distribution.
 |:------------------------------------------------------------------:|:------------------------------------------------------------------:|
 |![Fluent dark](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Fluent_dark_1.png)|![Fluent light](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Fluent_light_1.png)|
 
-### Two for user likes Unix style 
+### Eight for user likes Unix style 
   
 |          BRGV-OS with theme MacTahoe dark                           |            BRGV-OS with theme MacTahoe light                        |
 |:-------------------------------------------------------------------:|:-------------------------------------------------------------------:|
