@@ -39,46 +39,67 @@ To install **BRGV-OS** on a hard disk, it is necessary to complete 13 steps, pre
 ### 1. Choosing the system keyboard  
 Position yourself in the menu window on the `Keyboard` option and press `Enter`. A new window will open where you can select the keyboard layout used by the system. In this case, select `us` and confirm the choice by pressing Enter.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_005.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_006.png)
+|                     |                     |
+|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_005.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_006.png)|
 
 ### 2. Checking network functionality  
 Next, check the network functionality by navigating to the `Network` menu in the window and pressing Enter. A new window will open informing you that the network is functioning—assuming the computer is connected to a network with a DHCP server. If the network has no DHCP or the network card is not configured, manual setup will be required, preferably using the `nmtui` utility.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_007.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_008.png)
+|                     |                     |
+|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_007.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_008.png)|
 
 ### 3. Choosing the installation source  
 To select the installation source, choose `Source` from the installation menu window and press Enter. A new window will open where you select `Local` to install packages from the ISO image. The `Network` option should only be used if you want to download core packages from the internet. In this case, to have a system identical to the `Live` image, choose `Local`.
 
-
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_009.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_010.png)
+|                     |                     |
+|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_009.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_010.png)|
 
 ### 4. Selecting the repository  
-To choose the repository closest to your location with the fastest download speed, select `Mirror` from the menu window and press Enter. A window with information will open; after reviewing it, press Enter to continue. A new window will appear where you select your continent based on location and confirm with Enter. This action opens another window listing servers for the selected continent. Choose one and confirm with Enter. A window will then inform you that the installation repository will be changed. Confirm by pressing Enter. After confirmation, a window will appear showing your connection speed and that the update took place. Press Enter to continue.
+To choose the repository closest to your location with the fastest download speed, select `Mirror` from the menu window and press Enter. A window with information will open; after reviewing it, press Enter to continue. A new window will appear where you select your continent based on location and confirm with Enter. 
 
+|                     |                     |                     |
+|:-------------------:|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_011.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_012.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_013.png)|
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_011.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_012.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_013.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_014.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_015.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_016.png)
+This action opens another window listing servers for the selected continent. Choose one and confirm with Enter. A window will then inform you that the installation repository will be changed. Confirm by pressing Enter. After confirmation, a window will appear showing your connection speed and that the update took place. Press Enter to continue.
+
+|                     |                     |                     |
+|:-------------------:|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_014.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_015.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_016.png)|
 
 ### 5. Setting the system name  
 Select `Hostname` from the menu window and confirm with Enter. A new window will open where you set the system’s name and confirm with Enter.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_017.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_018.png)
+|                     |                     |
+|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_017.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_018.png)|
 
 ### 6. Establishing system localization  
 To set the system language, select `Locale` from the menu window and press Enter. A new window will open where you choose the system language. In this case, en_US.UTF-8 (English USA) was selected.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_019.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_020.png)
+|                     |                     |
+|:-------------------:|:-------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_019.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_020.png)|
 
-### 7.
+### 7. Setting the Time Zone  
+To select the time zone where our machine is located, choose `Timezone` and press `enter`. A new window will open where you select the corresponding continent and press `enter`. Next, another window will open where you select the capital city of the desired time zone's country and confirm by pressing `enter`.
+
+### 8. Setting the Root User Password  
+To set the system administrator’s password, known as root, select `RootPassword` from the menu window and press `enter`. A new window will open where you enter the password and confirm it by pressing `enter`. You will then be asked to re-enter the password to confirm; press `enter` again.
+
+### 9. Setting the System User  
+To set up the user account, select `UserAccount` and confirm by pressing `Enter`. A dialog window will open where you will set the username for login, then confirm with `Enter`. Next, another window will open to enter the display name, typically the user's real name, and confirm with `Enter`. Then, you'll need to enter the user’s login password and confirm with `Enter`. A new window will prompt you to re-enter the password for confirmation; press `Enter` again. After confirmation, another window will open to set the groups that the user belongs to, based on their department, and confirm with `Enter`.
+
+### 10. Installing the Bootloader  
+The bootloader is the program that helps us start the system. To install it, select `BootLoader` and confirm with the `Enter` key. A new window will open where you select the disk on which the bootloader will be installed; in this case, there is only one disk, so the choice is straightforward :). Confirm the action with `Enter`. Then, a new window will open to confirm that you want to install the graphical version of the bootloader for easier use.
+
+### 11. Partitioning the Hard Drive  
+Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, you select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`. Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions.
+
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_021.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_022.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_023.png)
