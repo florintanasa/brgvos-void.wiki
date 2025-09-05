@@ -2,7 +2,6 @@
 
 BRGV-OS is based on Void Linux, is a custom Void Linux based distribution.
 
-[Install BRGV-OS using btrfs file system.](https://github.com/florintanasa/brgvos-void/wiki/Install-BRGV%E2%80%90OS-using-btrfs-file-system)
 
 ## In BRGV-OS exist 10 themes 
 
