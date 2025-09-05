@@ -32,24 +32,53 @@ The following screenshots of the installation process will be taken from the con
 |:------------------------:|:-----------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_003.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_004.png)|  
   
+To navigate through the menus, use the arrow keys (`left`, `right`, `up`, `down`) and the Tab key. Selection is made with `Enter` or the `Space-bar`.
 
+To install **BRGV-OS** on a hard disk, it is necessary to complete 13 steps, preferably in the following order:
+
+### 1. Choosing the system keyboard  
+Position yourself in the menu window on the `Keyboard` option and press `Enter`. A new window will open where you can select the keyboard layout used by the system. In this case, select `us` and confirm the choice by pressing Enter.
 
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_005.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_006.png)
+
+### 2. Checking network functionality  
+Next, check the network functionality by navigating to the `Network` menu in the window and pressing Enter. A new window will open informing you that the network is functioning—assuming the computer is connected to a network with a DHCP server. If the network has no DHCP or the network card is not configured, manual setup will be required, preferably using the `nmtui` utility.
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_007.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_008.png)
+
+### 3. Choosing the installation source  
+To select the installation source, choose `Source` from the installation menu window and press Enter. A new window will open where you select `Local` to install packages from the ISO image. The `Network` option should only be used if you want to download core packages from the internet. In this case, to have a system identical to the `Live` image, choose `Local`.
+
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_009.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_010.png)
+
+### 4. Selecting the repository  
+To choose the repository closest to your location with the fastest download speed, select `Mirror` from the menu window and press Enter. A window with information will open; after reviewing it, press Enter to continue. A new window will appear where you select your continent based on location and confirm with Enter. This action opens another window listing servers for the selected continent. Choose one and confirm with Enter. A window will then inform you that the installation repository will be changed. Confirm by pressing Enter. After confirmation, a window will appear showing your connection speed and that the update took place. Press Enter to continue.
+
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_011.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_012.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_013.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_014.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_015.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_016.png)
+
+### 5. Setting the system name  
+Select `Hostname` from the menu window and confirm with Enter. A new window will open where you set the system’s name and confirm with Enter.
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_017.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_018.png)
+
+### 6. Establishing system localization  
+To set the system language, select `Locale` from the menu window and press Enter. A new window will open where you choose the system language. In this case, en_US.UTF-8 (English USA) was selected.
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_019.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_020.png)
+
+### 7.
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_021.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_022.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_023.png)
