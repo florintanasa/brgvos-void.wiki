@@ -258,3 +258,146 @@ This was all steps to install **BRGV-OS** on a virtual machine, but also in real
 In next step is defined how we can configure the system to use snapper for snapshots backup.
 
 ## Install and configure snapper
+First is necessary to install snapper and second is necessary to configure to be used on BRGV-OS. Also is possible to install snapper-gui a visual application to be used with snapper.
+
+1. Install snapper
+Before to install snapper is necessaru to update the system:
+
+```bash
+sudo xbps-install -Suy
+```
+Then install snapper and grub-btrfs, this show the snapshots in grub bootloader.
+
+```bash
+sudo xbps-install -S snapper grub-btrfs grub-btrfs-runit
+```
+After that start the services snapperd and grub-btrfs
+
+```bash 
+sudo ln -sf /etc/sv/{snapperd,grub-btrfs} /var/service
+```
+Check if the services start.
+
+```bash
+sudo vsv status snapperd grub-btrfs
+```
+If the answer is something like next message, is ok.
+
+```txt
+```
+2. Configure snapper
+Before to create config file for root partition unmount partion mounted on `/.snapshots` directory and the delete this directory. This is necessary because `snapper create-config` automatically creates a subvolume `.snapshots` with the root subvolume `@` as its parent.
+
+```bash 
+sudo umount /.snapshots 
+sudo rm -r /.snapshots
+```
+Next create config file for snapper, named `root` for root directory `/`.
+
+```bash
+sudo snapper -c root create-config /
+```
+Now edit config file `root`.
+
+```bash
+sudo nano /etc/snapper/configs/root 
+```
+Add the your user name in next line, in my case is `florin`. This modification give to user the wright to take snapshots and perfom operations with on it.
+
+```txt
+ALLOW_USERS="florin" 
+```
+
+Delete /.snapshots subvolume 
+
+```bash
+sudo btrfs subvolume delete /.snapshots
+```
+
+Create again `/.snapshots` directory.
+
+```bash
+sudo mkdir /.snapshots
+```
+
+Mount `@snapshots` subvolume on new `/.snapshots` directory, but because this defined on `/etc/fastab` can use next command:
+
+```bash
+sudo mount -a
+```
+
+Check
+```bash
+mount | grep snapshots
+```
+
+The change the permissions and the grup owner for users acces.
+
+```bash
+sudo chmod a+rx /.snapshots
+sudo chown :users /.snapshots
+```
+
+Verify is exist a snappsots:
+
+```bash
+snapper -c root list
+```
+
+Create first snapshot:
+
+```bash
+sudo snapper -c root create -c timeline -d "First snapshot"
+```
+
+Check again the list with snapshots. This time the snapshot create in last command appear in the list.
+
+```bash
+snapper -c root list
+```
+
+Pepare grub-btrfs:
+
+```bash
+sudo /etc/grub.d/41_snapshots-btrfs 
+sudo grub-mkconfig -o /boot/grub/grub.cfg 
+```
+
+For gui management install `snapper-gui`.  
+First create a directory `git`:
+
+```bash
+mkdir git
+```
+
+Change the work directory:
+
+```bash
+cd git
+```
+
+Clone the project:
+
+```bash
+git clone https://github.com/ricardo-vieira/snapper-gui/
+```
+
+Change again the work directory in teh `snapper-gui`:
+
+```bash 
+cd snapper-gui/
+```
+
+Install `snapper-gui` using next command:
+
+```bash
+sudo python3 setup.py install
+```
+
+Start apllication
+
+```
+snapper-gui
+```
+
+Now the user can see the config file, and snapshots created before.
