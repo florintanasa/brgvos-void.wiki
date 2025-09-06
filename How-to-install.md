@@ -206,13 +206,17 @@ Finalize the step by confirming with `Enter` on `Done`.
 ### 13. Reviewing selected options and starting installation
 To review the options chosen in the previous `12` steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_066.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_067.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_068.png)
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_066.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_067.png)|
 
 Next, select `Install` from the main menu list and confirm with `Enter`. A dialog will appear detailing the partition mounting and which ones will be formatted. Partitions marked as `NEW FILESYSTEM` will be formatted. A warning message in red will inform the user that data on formatted partitions will be lost.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_069.png)
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_068.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_069.png)|
+
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_070.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_071.png)
 
