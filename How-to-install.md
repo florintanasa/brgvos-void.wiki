@@ -251,20 +251,7 @@ You can change the theme according to user preference. In this case, switch to `
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
-|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)|||
-
-
-       
-
-
-
-
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_085.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)
-
-
-
-
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_085.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)|
 
 If a dark theme is preferred, choose `Dark style`.
 
