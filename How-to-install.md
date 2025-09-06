@@ -206,17 +206,45 @@ Finalize the step by confirming with `Enter` on `Done`.
 ### 13. Reviewing selected options and starting installation
 To review the options chosen in the previous `12` steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
 
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_066.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_067.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_068.png)
+
 Next, select `Install` from the main menu list and confirm with `Enter`. A dialog will appear detailing the partition mounting and which ones will be formatted. Partitions marked as `NEW FILESYSTEM` will be formatted. A warning message in red will inform the user that data on formatted partitions will be lost.
+
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_069.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_070.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_071.png)
 
 Confirm with `Enter` to begin the actual installation process. You can see installation details in the `tty8` console by pressing `ALT+F8`. To return to the main console at `tty1`, press `ALT+F1`, which will show the installation progress percentage.
 
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_072.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_073.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_074.png)
+
 After files are copied from the Live image, a window will appear to choose which services should start automatically. Confirm with `Enter`.
+
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_075.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_076.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_077.png)
 
 Finally, a prompt will ask to reboot into the new system—confirm with `Enter`.
 
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_078.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_079.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_080.png)
+
 Upon reboot, the `grub` bootloader will appear. During the kernel and service loading sequence, `plymouth` will display the system name and logo.
 
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_081.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_082.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)
+
 Once loading finishes, you will be greeted by the `gdm` manager, which handles login and starts the `Gnome` session.
+
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_084.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_085.png)
+![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)
 
 After choosing the user and entering the password created during installation, confirmed with `Enter`, you will enter the Gnome graphical environment.
 
@@ -224,45 +252,4 @@ You can change the theme according to user preference. In this case, switch to `
 
 If a dark theme is preferred, choose `Dark style`.
 
-
-
-
-
-
-
-
-
-
-
-
-12.
-
-
-
-
-
-
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_066.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_067.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_068.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_069.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_070.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_071.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_072.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_073.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_074.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_075.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_076.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_077.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_078.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_079.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_080.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_081.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_082.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_084.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_085.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_087.png)
-
-
