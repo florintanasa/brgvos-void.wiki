@@ -256,3 +256,4 @@ You can change the theme according to user preference. In this case, switch to `
 This was all steps to install **BRGV-OS** on a virtual machine, but also in real machine is the same steps.
 In next step is defined how we can configure the system to use snapper for snapshots backup.
 
+## Install and configure snapper
