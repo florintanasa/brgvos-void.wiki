@@ -87,54 +87,67 @@ To set the system language, select `Locale` from the menu window and press Enter
 ### 7. Setting the Time Zone  
 To select the time zone where our machine is located, choose `Timezone` and press `enter`. A new window will open where you select the corresponding continent and press `enter`. Next, another window will open where you select the capital city of the desired time zone's country and confirm by pressing `enter`.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_021.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_022.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_023.png)
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_021.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_022.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_023.png)|
 
 ### 8. Setting the Root User Password  
 To set the system administrator’s password, known as root, select `RootPassword` from the menu window and press `enter`. A new window will open where you enter the password and confirm it by pressing `enter`. You will then be asked to re-enter the password to confirm; press `enter` again.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_024.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_025.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_026.png)
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_024.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_025.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_026.png)|
 
 ### 9. Setting the System User  
-To set up the user account, select `UserAccount` and confirm by pressing `Enter`. A dialog window will open where you will set the username for login, then confirm with `Enter`. Next, another window will open to enter the display name, typically the user's real name, and confirm with `Enter`. Then, you'll need to enter the user’s login password and confirm with `Enter`. A new window will prompt you to re-enter the password for confirmation; press `Enter` again. After confirmation, another window will open to set the groups that the user belongs to, based on their department, and confirm with `Enter`.
+To set up the user account, select `UserAccount` and confirm by pressing `Enter`. A dialog window will open where you will set the username for login, then confirm with `Enter`. Next, another window will open to enter the display name, typically the user's real name, and confirm with `Enter`.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_027.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_028.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_029.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_030.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_031.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_032.png)
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_027.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_028.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_029.png)|
+
+Then, you'll need to enter the user’s login password and confirm with `Enter`. A new window will prompt you to re-enter the password for confirmation; press `Enter` again. After confirmation, another window will open to set the groups that the user belongs to and confirm with `Enter`.
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_030.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_031.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_032.png)|
 
 ### 10. Installing the Bootloader  
 The bootloader is the program that helps us start the system. To install it, select `BootLoader` and confirm with the `Enter` key. A new window will open where you select the disk on which the bootloader will be installed; in this case, there is only one disk, so the choice is straightforward :). Confirm the action with `Enter`. Then, a new window will open to confirm that you want to install the graphical version of the bootloader for easier use.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_033.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_034.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_035.png)
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_033.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_034.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_035.png)|
 
 ### 11. Partitioning the Hard Drive  
-Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, you select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`. Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions.
+Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, you select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_036.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_037.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_038.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_039.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_040.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_041.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_042.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_043.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_044.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_045.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_046.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_047.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_048.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_049.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_050.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_051.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_052.png)
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_036.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_037.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_038.png)|
+
+Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions.
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_039.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_040.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_041.png)|
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_042.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_043.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_044.png)|
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_045.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_046.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_047.png)|
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_048.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_049.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_050.png)|
+
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_051.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_052.png)|
+
+
 
 12.
 
