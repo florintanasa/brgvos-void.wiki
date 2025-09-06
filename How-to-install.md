@@ -167,11 +167,23 @@ In the Live image’s `Gnome` graphical interface, there’s a program called `G
 
 From the menu window, select `Filesystems` and confirm by pressing `Enter`. A new window will open where you select the `/dev/vda1` partition of 1G, previously defined as `EFI system`, confirming with `Enter`. Then another window will open to choose the file system type, basically how the partition will be formatted. In this case, the partition will be formatted as `vfat` or `FAT32`. Confirm with `Enter`.
 
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_053.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_054.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_055.png)|
+
 A new window will appear where you need to specify the mount point as `/boot/efi`. After confirming with `Enter`, a dialog will ask if you want to format the partition. Confirm by pressing `Enter` on `Yes`.  
 Note: If the partition was previously defined and is already used by other operating systems as an EFI partition, then deny formatting by selecting `No` with `Enter`. Otherwise, it will be reformatted during installation, making the old system unusable. Next, define the `/dev/vda2` partition sized 4G.
 
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_056.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_057.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_058.png)|
+
 The `/dev/vda2` partition was defined as type `Linux swap`, so select the file system type as `swap`. After confirming with `Enter`, a new window will ask for confirmation to format — confirm with `Enter` on `Yes`.  
 Note: If the partition was previously defined and already used by other operating systems as a swap partition, deny formatting by selecting `No` with `Enter`. Otherwise, reformatting changes the partition’s `UUID`, causing boot issues in the old system. Finally, select the last partition `/dev/vda3` sized 27G.
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_059.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_060.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_061.png)|
 
 After confirming with `Enter`, a window will open to select the file system type `btrfs`. This option automatically creates the following subvolumes:
 * @, which will be mounted at `/`;
@@ -181,9 +193,17 @@ After confirming with `Enter`, a window will open to select the file system type
 * @snapshots, which will be mounted at `/.snapshots`.
 Confirm with `Enter`, then a window will appear where the mount point `/` will be set. Confirm with `Enter` on `Ok`. After confirmation, it will ask again to confirm formatting the partition. Agree by pressing `Enter` on `yes`.
 
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_062.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_063.png)|
+
 Finalize the step by confirming with `Enter` on `Done`.
 
-13. Reviewing selected options and starting installation
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_064.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_065.png)|
+
+### 13. Reviewing selected options and starting installation
 
 To review the options chosen in the previous 12 steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
 
@@ -220,19 +240,9 @@ If a dark theme is preferred, choose `Dark style`.
 
 
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_053.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_054.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_055.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_056.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_057.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_058.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_059.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_060.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_061.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_062.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_063.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_064.png)
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_065.png)
+
+
+
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_066.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_067.png)
 ![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_068.png)
