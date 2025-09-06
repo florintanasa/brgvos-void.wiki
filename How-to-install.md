@@ -243,7 +243,7 @@ After choosing the user and entering the password created during installation, c
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_077.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_078.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_079.png)|
 
 
-You can change the theme according to user preference. In this case, switch to `WhiteSurLight` and log out, then log back in to apply the new settings.
+You can change the theme according to user preference. In this case, switch to `WhiteSurLight` and log out, then log back in to apply the new settings. If a dark theme is preferred, choose `Dark style`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
@@ -251,8 +251,8 @@ You can change the theme according to user preference. In this case, switch to `
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
-|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_085.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_083.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_086.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_087.png)|
 
-If a dark theme is preferred, choose `Dark style`.
+This was all steps to install **BRGV-OS** on a virtual machine, but also in real machine is the same steps.
+In next step is defined how we can configure the system to use snapper for snapshots backup.
 
-![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_087.png)
