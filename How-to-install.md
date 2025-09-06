@@ -119,33 +119,100 @@ The bootloader is the program that helps us start the system. To install it, sel
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_033.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_034.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_035.png)|
 
 ### 11. Partitioning the Hard Drive  
+The partition scheme for the 32G hard drive will be as follows:
+
+* 1G for `/boot/efi`, the partition type will be `EFI system`;
+* 4G for `swap`, the partition type will be `Linux swap`;
+* 27G for `/`, the partition type will be `Linux filesystem`;
+
 Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, you select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_036.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_037.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_038.png)|
 
-Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions.
+Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions. A new partition will be created by selecting `New` from the menu.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_039.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_040.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_041.png)|
 
+The partition size will be 1G. Change the partition type by selecting `Type` and then choose `EFI System` from the list; this will be the partition later mounted at `/boot/efi`. Next, create the `swap` partition by selecting `New` again.
+
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_042.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_043.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_044.png)|
+
+The `swap` partition is usually sized at twice the RAM to safely support hibernation. Here, it will be set to 4G, which is sufficient for this virtual machine's needs. Then select `Type` and pick `Linux swap` from the list.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_045.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_046.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_047.png)|
 
+Next comes the partition to be mounted at `/` (root). It will use the remaining unused space, in this case, 27G. There’s no need to change its partition type since it’s already set as `Linux filesystem`. To save the partition table, select `Write`.
+
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_048.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_049.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_050.png)|
 
+You’ll need to confirm with `yes` because this operation modifies the existing partition table. Finally, exit the partitioning program by selecting `Quit`.
+
 |                    |                    |
 |:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_051.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_052.png)|
+
+In the Live image’s `Gnome` graphical interface, there’s a program called `Gparted` that can be used for the same purposes. Additionally, it can resize partitions in cases where the hard drive is shared with other systems or already contains a partition table with data.
+
+### 12. Defining file systems and their mount points
+
+From the menu window, select `Filesystems` and confirm by pressing `Enter`. A new window will open where you select the `/dev/vda1` partition of 1G, previously defined as `EFI system`, confirming with `Enter`. Then another window will open to choose the file system type, basically how the partition will be formatted. In this case, the partition will be formatted as `vfat` or `FAT32`. Confirm with `Enter`.
+
+A new window will appear where you need to specify the mount point as `/boot/efi`. After confirming with `Enter`, a dialog will ask if you want to format the partition. Confirm by pressing `Enter` on `Yes`.  
+Note: If the partition was previously defined and is already used by other operating systems as an EFI partition, then deny formatting by selecting `No` with `Enter`. Otherwise, it will be reformatted during installation, making the old system unusable. Next, define the `/dev/vda2` partition sized 4G.
+
+The `/dev/vda2` partition was defined as type `Linux swap`, so select the file system type as `swap`. After confirming with `Enter`, a new window will ask for confirmation to format — confirm with `Enter` on `Yes`.  
+Note: If the partition was previously defined and already used by other operating systems as a swap partition, deny formatting by selecting `No` with `Enter`. Otherwise, reformatting changes the partition’s `UUID`, causing boot issues in the old system. Finally, select the last partition `/dev/vda3` sized 27G.
+
+After confirming with `Enter`, a window will open to select the file system type `btrfs`. This option automatically creates the following subvolumes:
+* @, which will be mounted at `/`;
+* @home, which will be mounted at `/home`;
+* @var_log, which will be mounted at `/var/log`;
+* @var_lib, which will be mounted at `/var/lib`;
+* @snapshots, which will be mounted at `/.snapshots`.
+Confirm with `Enter`, then a window will appear where the mount point `/` will be set. Confirm with `Enter` on `Ok`. After confirmation, it will ask again to confirm formatting the partition. Agree by pressing `Enter` on `yes`.
+
+Finalize the step by confirming with `Enter` on `Done`.
+
+13. Reviewing selected options and starting installation
+
+To review the options chosen in the previous 12 steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
+
+Next, select `Install` from the main menu list and confirm with `Enter`. A dialog will appear detailing the partition mounting and which ones will be formatted. Partitions marked as `NEW FILESYSTEM` will be formatted. A warning message in red will inform the user that data on formatted partitions will be lost.
+
+Confirm with `Enter` to begin the actual installation process. You can see installation details in the `tty8` console by pressing `ALT+F8`. To return to the main console at `tty1`, press `ALT+F1`, which will show the installation progress percentage.
+
+After files are copied from the Live image, a window will appear to choose which services should start automatically. Confirm with `Enter`.
+
+Finally, a prompt will ask to reboot into the new system—confirm with `Enter`.
+
+Upon reboot, the `grub` bootloader will appear. During the kernel and service loading sequence, `plymouth` will display the system name and logo.
+
+Once loading finishes, you will be greeted by the `gdm` manager, which handles login and starts the `Gnome` session.
+
+After choosing the user and entering the password created during installation, confirmed with `Enter`, you will enter the Gnome graphical environment.
+
+You can change the theme according to user preference. In this case, switch to `WhiteSurLight` and log out, then log back in to apply the new settings.
+
+If a dark theme is preferred, choose `Dark style`.
+
+
+
+
+
+
+
+
+
 
 
 
