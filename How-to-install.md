@@ -37,62 +37,62 @@ To navigate through the menus, use the arrow keys (`left`, `right`, `up`, `down`
 To install **BRGV-OS** on a hard disk, it is necessary to complete 13 steps, preferably in the following order:
 
 ### 1. Choosing the system keyboard  
-Position yourself in the menu window on the `Keyboard` option and press `Enter`. A new window will open where you can select the keyboard layout used by the system. In this case, select `us` and confirm the choice by pressing Enter.
+Position yourself in the menu window on the `Keyboard` option and press `Enter`. A new window will open where you can select the keyboard layout used by the system. In this case, select `us` and confirm the choice by pressing `Enter`.
 
 |                     |                     |
 |:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_005.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_006.png)|
 
 ### 2. Checking network functionality  
-Next, check the network functionality by navigating to the `Network` menu in the window and pressing Enter. A new window will open informing you that the network is functioning—assuming the computer is connected to a network with a DHCP server. If the network has no DHCP or the network card is not configured, manual setup will be required, preferably using the `nmtui` utility.
+Next, check the network functionality by navigating to the `Network` menu in the window and pressing `Enter`. A new window will open informing you that the network is functioning—assuming the computer is connected to a network with a `DHCP` server. If the network has no `DHCP` or the network card is not configured, manual setup will be required, preferably using the `nmtui` utility.
 
 |                     |                     |
 |:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_007.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_008.png)|
 
 ### 3. Choosing the installation source  
-To select the installation source, choose `Source` from the installation menu window and press Enter. A new window will open where you select `Local` to install packages from the ISO image. The `Network` option should only be used if you want to download core packages from the internet. In this case, to have a system identical to the `Live` image, choose `Local`.
+To select the installation source, choose `Source` from the installation menu window and press `Enter`. A new window will open where you select `Local` to install packages from the `ISO` image. The `Network` option should only be used if you want to download core packages from the internet. In this case, to have a system identical to the `Live` image, choose `Local`.
 
 |                     |                     |
 |:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_009.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_010.png)|
 
 ### 4. Selecting the repository  
-To choose the repository closest to your location with the fastest download speed, select `Mirror` from the menu window and press Enter. A window with information will open; after reviewing it, press Enter to continue. A new window will appear where you select your continent based on location and confirm with Enter. 
+To choose the repository closest to your location with the fastest download speed, select `Mirror` from the menu window and press `Enter`. A window with information will open; after reviewing it, press `Enter` to continue. A new window will appear where you select your continent based on location and confirm with `Enter`. 
 
 |                     |                     |                     |
 |:-------------------:|:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_011.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_012.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_013.png)|
 
-This action opens another window listing servers for the selected continent. Choose one and confirm with Enter. A window will then inform you that the installation repository will be changed. Confirm by pressing Enter. After confirmation, a window will appear showing your connection speed and that the update took place. Press Enter to continue.
+This action opens another window listing servers for the selected continent. Choose one and confirm with `Enter`. A window will then inform you that the installation repository will be changed. Confirm by pressing `Enter`. After confirmation, a window will appear showing your connection speed and that the update took place. Press `Enter` to continue.
 
 |                     |                     |                     |
 |:-------------------:|:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_014.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_015.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_016.png)|
 
 ### 5. Setting the system name  
-Select `Hostname` from the menu window and confirm with Enter. A new window will open where you set the system’s name and confirm with Enter.
+Select `Hostname` from the menu window and confirm with `Enter`. A new window will open where you set the system’s name and confirm again with `Enter`.
 
 |                     |                     |
 |:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_017.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_018.png)|
 
 ### 6. Establishing system localization  
-To set the system language, select `Locale` from the menu window and press Enter. A new window will open where you choose the system language. In this case, en_US.UTF-8 (English USA) was selected.
+To set the system language, select `Locale` from the menu window and press `Enter`. A new window will open where you choose the system language. In this case, `en_US.UTF-8` (English USA) was selected.
 
 |                     |                     |
 |:-------------------:|:-------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_019.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_020.png)|
 
 ### 7. Setting the Time Zone  
-To select the time zone where our machine is located, choose `Timezone` and press `enter`. A new window will open where you select the corresponding continent and press `enter`. Next, another window will open where you select the capital city of the desired time zone's country and confirm by pressing `enter`.
+To select the time zone where machine is located, choose `Timezone` and press `Enter`. A new window will open where select the corresponding continent and press `Enter`. Next, another window will open where you select the capital city of the desired time zone's country and confirm by pressing `Enter`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_021.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_022.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_023.png)|
 
 ### 8. Setting the Root User Password  
-To set the system administrator’s password, known as root, select `RootPassword` from the menu window and press `enter`. A new window will open where you enter the password and confirm it by pressing `enter`. You will then be asked to re-enter the password to confirm; press `enter` again.
+To set the system administrator’s password, known as `root`, select `RootPassword` from the menu window and press `Enter`. A new window will open where you enter the password and confirm it by pressing `Enter`. You will then be asked to re-enter the password to confirm; press `Enter` again.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
@@ -119,43 +119,43 @@ The bootloader is the program that helps us start the system. To install it, sel
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_033.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_034.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_035.png)|
 
 ### 11. Partitioning the Hard Drive  
-The partition scheme for the 32G hard drive will be as follows:
+The partition scheme for the `32G` hard drive will be as follows:
 
-* 1G for `/boot/efi`, the partition type will be `EFI system`;
-* 4G for `swap`, the partition type will be `Linux swap`;
-* 27G for `/`, the partition type will be `Linux filesystem`;
+* `1G` for `/boot/efi`, the partition type will be `EFI system`;
+* `4G` for `swap`, the partition type will be `Linux swap`;
+* `27G` for `/`, the partition type will be `Linux filesystem`;
 
-Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, you select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`.
+Since the hard drive needs partitioning, select `Partition` from the menu window and confirm with the `Enter` key. A window will open where you select the hard drive to be partitioned, in this case `/dev/vda`, and confirm with `Enter`. Next, select the utility to be used for partitioning. For simplicity, choose `cfdisc` and confirm with `Enter`. A window with helpful information will appear; continue by pressing `Enter`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_036.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_037.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_038.png)|
 
-Then, the `cfdisc` utility will launch and prompt you to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, you will proceed to set up the system partitions. A new partition will be created by selecting `New` from the menu.
+Then, the `cfdisc` utility will launch and prompt to choose the partition type to use, since the hard drive is new and has no previous partition scheme. Select `gpt`. In the following window, will proceed to set up the system partitions. A new partition will be created by selecting `New` from the menu.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_039.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_040.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_041.png)|
 
-The partition size will be 1G. Change the partition type by selecting `Type` and then choose `EFI System` from the list; this will be the partition later mounted at `/boot/efi`. Next, create the `swap` partition by selecting `New` again.
+The partition size will be `1G`. Change the partition type by selecting `Type` and then choose `EFI System` from the list; this will be the partition later mounted at `/boot/efi`. Next, create the `swap` partition by selecting `New` again.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_042.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_043.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_044.png)|
 
-The `swap` partition is usually sized at twice the RAM to safely support hibernation. Here, it will be set to 4G, which is sufficient for this virtual machine's needs. Then select `Type` and pick `Linux swap` from the list.
+The `swap` partition is usually sized at twice the RAM to safely support hibernation. Here, it will be set to `4G`, which is sufficient for this virtual machine's needs. Then select `Type` and pick `Linux swap` from the list.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_045.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_046.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_047.png)|
 
-Next comes the partition to be mounted at `/` (root). It will use the remaining unused space, in this case, 27G. There’s no need to change its partition type since it’s already set as `Linux filesystem`. To save the partition table, select `Write`.
+Next comes the partition to be mounted at `/` (root). It will use the remaining unused space, in this case, `27G`. There’s no need to change its partition type since it’s already set as `Linux filesystem`. To save the partition table, select `Write`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_048.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_049.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_050.png)|
 
-You’ll need to confirm with `yes` because this operation modifies the existing partition table. Finally, exit the partitioning program by selecting `Quit`.
+Is need to confirm with `yes` because this operation modifies the existing partition table. Finally, exit the partitioning program by selecting `Quit`.
 
 |                    |                    |
 |:------------------:|:------------------:|
@@ -164,22 +164,21 @@ You’ll need to confirm with `yes` because this operation modifies the existing
 In the Live image’s `Gnome` graphical interface, there’s a program called `Gparted` that can be used for the same purposes. Additionally, it can resize partitions in cases where the hard drive is shared with other systems or already contains a partition table with data.
 
 ### 12. Defining file systems and their mount points
-
-From the menu window, select `Filesystems` and confirm by pressing `Enter`. A new window will open where you select the `/dev/vda1` partition of 1G, previously defined as `EFI system`, confirming with `Enter`. Then another window will open to choose the file system type, basically how the partition will be formatted. In this case, the partition will be formatted as `vfat` or `FAT32`. Confirm with `Enter`.
+From the menu window, select `Filesystems` and confirm by pressing `Enter`. A new window will open where you select the `/dev/vda1` partition of `1G`, previously defined as `EFI system`, confirming with `Enter`. Then another window will open to choose the file system type, basically how the partition will be formatted. In this case, the partition will be formatted as `vfat` or `FAT32`. Confirm with `Enter`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_053.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_054.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_055.png)|
 
-A new window will appear where you need to specify the mount point as `/boot/efi`. After confirming with `Enter`, a dialog will ask if you want to format the partition. Confirm by pressing `Enter` on `Yes`.  
-Note: If the partition was previously defined and is already used by other operating systems as an EFI partition, then deny formatting by selecting `No` with `Enter`. Otherwise, it will be reformatted during installation, making the old system unusable. Next, define the `/dev/vda2` partition sized 4G.
+A new window will appear where is need to specify the mount point as `/boot/efi`. After confirming with `Enter`, a dialog will ask if the user want to format the partition. Confirm by pressing `Enter` on `Yes`.  
+Note: If the partition was previously defined and is already used by other operating systems as an `EFI` partition, then deny formatting by selecting `No` with `Enter`. Otherwise, it will be reformatted during installation, making the old system unusable. Next, define the `/dev/vda2` partition sized `4G`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_056.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_057.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_058.png)|
 
 The `/dev/vda2` partition was defined as type `Linux swap`, so select the file system type as `swap`. After confirming with `Enter`, a new window will ask for confirmation to format — confirm with `Enter` on `Yes`.  
-Note: If the partition was previously defined and already used by other operating systems as a swap partition, deny formatting by selecting `No` with `Enter`. Otherwise, reformatting changes the partition’s `UUID`, causing boot issues in the old system. Finally, select the last partition `/dev/vda3` sized 27G.
+Note: If the partition was previously defined and already used by other operating systems as a swap partition, deny formatting by selecting `No` with `Enter`. Otherwise, reformatting changes the partition’s `UUID`, causing boot issues in the old system. Finally, select the last partition `/dev/vda3` sized `27G`.
 
 |                    |                    |                    |
 |:------------------:|:------------------:|:------------------:|
@@ -191,6 +190,7 @@ After confirming with `Enter`, a window will open to select the file system type
 * @var_log, which will be mounted at `/var/log`;
 * @var_lib, which will be mounted at `/var/lib`;
 * @snapshots, which will be mounted at `/.snapshots`.
+
 Confirm with `Enter`, then a window will appear where the mount point `/` will be set. Confirm with `Enter` on `Ok`. After confirmation, it will ask again to confirm formatting the partition. Agree by pressing `Enter` on `yes`.
 
 |                    |                    |
@@ -204,8 +204,7 @@ Finalize the step by confirming with `Enter` on `Done`.
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_064.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/Install_065.png)|
 
 ### 13. Reviewing selected options and starting installation
-
-To review the options chosen in the previous 12 steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
+To review the options chosen in the previous `12` steps, press `Tab` to select the `Settings` button and confirm with `Enter`. A new window will open showing the list of options input or selected during the installation configuration. Review the options carefully, especially the partitions marked with `1`, which will be formatted. To close this view, press `Enter` on `EXIT`.
 
 Next, select `Install` from the main menu list and confirm with `Enter`. A dialog will appear detailing the partition mounting and which ones will be formatted. Partitions marked as `NEW FILESYSTEM` will be formatted. A warning message in red will inform the user that data on formatted partitions will be lost.
 
