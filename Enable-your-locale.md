@@ -1,5 +1,3 @@
-## Enable your locale
-
 ISO file en_US have only English USA locales enabled and the ISO file ro_RO, start with 28.08.2025, have ro_RO and en_US locales enabled.  
 If you download en_US version, and if you wish to add your locale, run next commands:
   
