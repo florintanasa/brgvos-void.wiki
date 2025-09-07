@@ -21,7 +21,7 @@ Or we can use `gnome-software` Software Gui.
 
 |                        OctoXBPS                             |                        Software                           |
 |:-----------------------------------------------------------:|:-------------------------------------------------------------:|
-|![octoXBPS](./screenshots/screenshot_octoxbps.png "octoXBPS")|![Aplications](./screenshots/screenshot_app.png "Applications")|
+|![octoXBPS](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/screenshot_octoxbps.png)|![Aplications](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/screenshot_app.png)|
 
 
 Using `nix` packages manager:
