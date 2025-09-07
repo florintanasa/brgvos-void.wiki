@@ -258,6 +258,19 @@ This was all steps to install **BRGV-OS** on a virtual machine, but also in real
 In next step is defined how we can configure the system to use snapper for snapshots backup.
 
 ## Install and configure snapper
+Btrfs subvolumes are separately mountable file systems within a physical partition.  
+Snapshots in Btrfs are a type of subvolume that shares data with another subvolume. They are created using the copy-on-write capabilities of Btrfs, which allows them to be quickly created with minimal disk space usage. Snapshots can be used to capture the state of a file system at a particular point in time and to roll back to a previous state if needed. 
+A snapshot is also considered a subvolume, carrying the initial content of the original subvolume. Subvolumes appear as directories and can be manipulated like any other directory, including being renamed or moved.  
+One of the primary purposes of subvolumes is to be explicitly included or excluded from snapshots. When using a snapshot to roll back the system, we need to ensure that data such as users' home directories, database server and contents or log files do not get lost or overwritten during a rollback. This is achieved by excluding certain Btrfs subvolumes from snapshots.  
+So the next subvolumes are excluded from snapshots:
+
+* `/home`, contains user data;
+* `/var/lib`, contains database data and virtual machines;
+* `/var/log`, contains logs;
+* `/.snapshots`, contains snapshots.
+
+It is necessary to create another config for these submodules (`/home`, `/var/lib`, `/var/log`), as managed separately.
+
 First is necessary to install snapper and second is necessary to configure to be used on BRGV-OS. Also is possible to install snapper-gui a visual application to be used with snapper.
 
 1. Install snapper
@@ -425,3 +438,8 @@ Some captures screen:
 |      Grub menu modified              |      Snapshot in grub menu              |
 |:------------------------------------:|:---------------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_10.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_11.png)|
+
+More info here:  
+[Snnaper basic concepts](https://documentation.suse.com/en-us/smart/systems-management/html/snapper-basic-concepts/index.html)  
+[Snnaper on archLinux Wiki](https://wiki.archlinux.org/title/Snapper)  
+[Other metod to install Voi Linux](https://github.com/Oku-Code/void-linux-guide/blob/main/void-setup-guide.md)  
