@@ -405,7 +405,7 @@ Now the user can see the config file, and snapshots created before.
 
 Some captures screen:
 
-|   sudo vsv status snapperd and grub-btrfs    |   sudo nano /etc/snapper/configs/root   |                    |
+|   sudo vsv status snapperd  sudo vsv status grub-btrfs    |   sudo nano /etc/snapper/configs/root   |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_01.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_02.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_03.png)|
 
