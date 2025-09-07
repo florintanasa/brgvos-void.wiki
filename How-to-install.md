@@ -303,10 +303,10 @@ Now edit config file `root`.
 ```bash
 sudo nano /etc/snapper/configs/root 
 ```
-Add the your user name in next line, in my case is `florin`. This modification give to user the wright to take snapshots and perfom operations with on it.
+Add the your `users` group in next line. This modification give to all users from `users` group the wright to create config and perfom operations with on it.
 
 ```txt
-ALLOW_USERS="florin" 
+ALLOW_GROUPS="users" 
 ```
 
 Delete /.snapshots subvolume 
@@ -405,7 +405,7 @@ Now the user can see the config file, and snapshots created before.
 
 Some captures screen:
 
-|                    |                    |                    |
+|   sudo vsv status snapperd and grub-btrfs    |   sudo nano /etc/snapper/configs/root   |                    |
 |:------------------:|:------------------:|:------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_01.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_02.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_03.png)|
 
