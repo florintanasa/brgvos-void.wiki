@@ -279,7 +279,8 @@ sudo ln -sf /etc/sv/{snapperd,grub-btrfs} /var/service
 Check if the services start.
 
 ```bash
-sudo vsv status snapperd grub-btrfs
+sudo vsv status snapperd
+sudo vsv status grub-btrfs
 ```
 If the answer is something like next message, is ok.
 
@@ -401,3 +402,26 @@ snapper-gui
 ```
 
 Now the user can see the config file, and snapshots created before.
+
+Some captures screen:
+
+|                    |                    |                    |
+|:------------------:|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_01.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_02.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_03.png)|
+
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_04.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_05.png)|
+
+
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_06.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_09.png)|
+
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_07.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_08.png)|
+
+|                    |                    |
+|:------------------:|:------------------:|
+|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_10.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_11.png)|
