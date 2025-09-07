@@ -383,7 +383,7 @@ Clone the project:
 git clone https://github.com/ricardo-vieira/snapper-gui/
 ```
 
-Change again the work directory in teh `snapper-gui`:
+Change again the work directory in `snapper-gui`:
 
 ```bash 
 cd snapper-gui/
@@ -405,23 +405,23 @@ Now the user can see the config file, and snapshots created before.
 
 Some captures screen:
 
-|   sudo vsv status snapperd  sudo vsv status grub-btrfs    |   sudo nano /etc/snapper/configs/root   |                    |
-|:------------------:|:------------------:|:------------------:|
+| Status snapperd and grub-btrfs  |   sudo nano /etc/snapper/configs/root   |      mount &#124; grep snapshots           |
+|:-------------------------------:|:---------------------------------------:|:------------------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_01.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_02.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_03.png)|
 
-|                    |                    |
-|:------------------:|:------------------:|
+|     Before `sudo chown :users /.snapshots`      |     After `sudo chown :users /.snapshots`      |
+|:-----------------------------------------------:|:----------------------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_04.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_05.png)|
 
 
-|                    |                    |
-|:------------------:|:------------------:|
+|      Verify is exist a snappsot using cli              |     Verify is exist a snappsot using snapper-gui         |
+|:------------------------------------------------------:|:--------------------------------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_06.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_09.png)|
 
-|                    |                    |
-|:------------------:|:------------------:|
+|     Pepare grub-btrfs               |         Update grub menu           |
+|:-----------------------------------:|:----------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_07.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_08.png)|
 
-|                    |                    |
-|:------------------:|:------------------:|
+|      Grub menu modified              |      Snapshot in grub menu              |
+|:------------------------------------:|:---------------------------------------:|
 |![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_10.png)|![alt](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/install/snapper_11.png)|
