@@ -26,8 +26,7 @@ These files are in continued modification, but was used for the next benchmarks 
 
 ---
 
-![Benchmark hernel for BRGV-OS](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/kernel/Benchmark_kernels_en.png)
-
+![Kernels Benchmark for BRGV-OS](https://github.com/florintanasa/brgvos-void/blob/main/screenshots/kernel/Benchmark_kernels_en.png)
 
 ---
 
