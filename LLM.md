@@ -1,1 +1,0 @@
-A large language model (LLM) is a type of artificial intelligence system that is trained on vast amounts of text data to understand and generate human-like text. LLMs can perform various tasks such as answering questions, summarizing text, and translating languages.
